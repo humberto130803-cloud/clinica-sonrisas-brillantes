@@ -1,1 +1,4 @@
-node_modules\ndist\n.vercel\n*.log
+node_modules
+dist
+.vercel
+*.log
